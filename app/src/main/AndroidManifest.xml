@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permissions -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CollegeCanteenFoodOrderingApp"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="31">
+
+        <!-- Splash Activity (Launcher) -->
+        <activity
+            android:name=".auth.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.CollegeCanteenFoodOrderingApp.NoActionBar">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Auth Activities -->
+        <activity
+            android:name=".auth.LoginActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".auth.RegisterActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".auth.ForgotPasswordActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Student Flow Activities -->
+        <activity
+            android:name=".student.StudentMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".student.ProductDetailActivity"
+            android:exported="false" />
+        <activity
+            android:name=".student.OrderTrackingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".student.CartActivity"
+            android:exported="false"
+            android:parentActivityName=".student.StudentMainActivity" />
+        <activity
+            android:name=".student.CheckoutActivity"
+            android:exported="false"
+            android:parentActivityName=".student.CartActivity" />
+
+        <!-- Admin Flow Activities -->
+        <activity
+            android:name=".admin.AdminMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddEditFoodActivity"
+            android:exported="false"
+            android:parentActivityName=".admin.AdminMainActivity" />
+        <activity
+            android:name=".admin.AdminCategoriesActivity"
+            android:exported="false"
+            android:parentActivityName=".admin.AdminMainActivity" />
+
+    </application>
+
+</manifest>

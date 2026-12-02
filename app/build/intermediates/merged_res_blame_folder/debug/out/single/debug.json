@@ -1,0 +1,458 @@
+[
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_category_snacks.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_category_snacks.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_checkout.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_checkout.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_shopping_cart.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_shopping_cart.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_category_desserts.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_category_desserts.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_gradient_brown_caramel.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_gradient_brown_caramel.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_splash_logo.png.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_splash_logo.png"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_header_gradient.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_header_gradient.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_chip_selected.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_chip_selected.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_category_chip.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_category_chip.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_category_beverages.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_category_beverages.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_restaurant_menu.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_restaurant_menu.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-xxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-xxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_fragment_admin_users.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/fragment_admin_users.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/xml_backup_rules.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_veg.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_veg.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_logo.png.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/logo.png"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_membership_card.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_membership_card.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_non_veg.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_non_veg.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/animator_btn_3d_press.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/animator/btn_3d_press.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_local_offer.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_local_offer.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_coupon_tag.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_coupon_tag.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_logout.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_button_primary.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_filter.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_filter.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_food_admin.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_food_admin.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_product_detail.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_product_detail.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_arrow_back.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_arrow_back.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_bell.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_bell.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_admin_categories.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_admin_categories.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_glass_card_3d.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_glass_card_3d.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_admin_category.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_admin_category.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/menu_bottom_nav_admin.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/menu/bottom_nav_admin.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_category_coffee.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_category_coffee.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_add_edit_food.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_add_edit_food.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_food_review.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_food_review.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/anim_layout_animation_fall_down.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/anim/layout_animation_fall_down.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_search_box.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_search_box.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_delete.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_favorite_border.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_favorite_border.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_coupon_applied.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_coupon_applied.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_users.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_users.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-mdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-mdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-xhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-xhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_app_logo.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_app_logo.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_fragment_student_home.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/fragment_student_home.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_student_main.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_student_main.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_person.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_user_admin.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_user_admin.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_checkout_coupon.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_checkout_coupon.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-hdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-hdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_cart.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_cart.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_login.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_fragment_admin_dashboard.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/fragment_admin_dashboard.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_official_logo.png.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_official_logo.png"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_cafe_pattern.png.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_cafe_pattern.png"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_admin_main.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_admin_main.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_star_border.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_star_border.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_status_badge.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_status_badge.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_category_pasta.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_category_pasta.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_category_burger.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_category_burger.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/anim_slide_up.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/anim/slide_up.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_card_starbucks.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_card_starbucks.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_chip_unselected.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_chip_unselected.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_history.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_history.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_forgot_password.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_forgot_password.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_star.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_category_all.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_category_all.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/color_nav_item_color.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/color/nav_item_color.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_order_tracking.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_order_tracking.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_favorite_filled.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_favorite_filled.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/anim_item_animation_fall_down.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/anim/item_animation_fall_down.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_category_pizza.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_category_pizza.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/menu_bottom_nav_student.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/menu/bottom_nav_student.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/animator_card_3d_hover.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/animator/card_3d_hover.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_banner_gradient.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_banner_gradient.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_food_placeholder.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_food_placeholder.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_notification_logo.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_notification_logo.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_promo_banner.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_promo_banner.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_app_logo_foreground.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_app_logo_foreground.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_cart.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_cart.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_fragment_admin_food.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/fragment_admin_food.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_minus.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_minus.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_gradient_cream.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_gradient_cream.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_fragment_profile.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_search.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_edit.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_order_student.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_order_student.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_register.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_add.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-xxxhdpi_ic_launcher_foreground.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-xxxhdpi/ic_launcher_foreground.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_fragment_admin_orders.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/fragment_admin_orders.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/xml_data_extraction_rules.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_activity_splash.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_dashboard.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_dashboard.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_fragment_student_favorites.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/fragment_student_favorites.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_ic_check_circle.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_fragment_student_orders.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/fragment_student_orders.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/drawable_bg_cafe_theme.png.flat",
+        "source": "com.canteen.foodordering.app-main-7:/drawable/bg_cafe_theme.png"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_food_student.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_food_student.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.canteen.foodordering.app-main-7:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_order_admin.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_order_admin.xml"
+    },
+    {
+        "merged": "com.canteen.foodordering.app-merged_res-5:/layout_item_order_subitem.xml.flat",
+        "source": "com.canteen.foodordering.app-main-7:/layout/item_order_subitem.xml"
+    }
+]
